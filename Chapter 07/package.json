@@ -8,7 +8,7 @@
     "build": "parcel build index.html"
   },
   "dependencies": {
-    "immutable": "4.0.0-rc.12"
+    "immutable": "4.3.8"
   },
   "devDependencies": {
     "@babel/core": "7.2.0",
